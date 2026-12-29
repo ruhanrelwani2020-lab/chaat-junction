@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  font-family: 'Raleway', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #160B07;
+  color: #FFF7ED;
+}
+
+@keyframes marqueeBlink {
+  0%, 100% {
+    opacity: 1;
+    filter: drop-shadow(0 0 6px #FEF08A);
+    transform: scale(1.1);
+  }
+  50% {
+    opacity: 0.35;
+    filter: none;
+    transform: scale(0.8);
+  }
+}
+
+.animate-marquee-even,
+.animate-marquee-odd {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-marquee-even {
+  animation: marqueeBlink 1.1s ease-in-out infinite;
+}
+
+.animate-marquee-odd {
+  animation: marqueeBlink 1.1s ease-in-out infinite 0.55s;
+}
